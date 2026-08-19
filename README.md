@@ -1,4 +1,4 @@
-### gcp_qwen8B_a2ui_in_action_adk_pycode
+### Building a UI-Generating AI Agent with A2UI and Google ADK - using Qwen8B and OpenRouter/Tencent
 using Openrouter - tencent/hy3 model connecting to Google ADK to experiment A2UI - https://a2ui.org/
 <img width="1913" height="1078" alt="1" src="https://github.com/user-attachments/assets/325b086d-d99b-49a1-a81a-aea508ceab95" />
 <img width="1873" height="1047" alt="3" src="https://github.com/user-attachments/assets/36b4cfd8-5da0-4410-9648-c329a84e9d4c" />
